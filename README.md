@@ -27,3 +27,4 @@ Client / Stub
 ```
 
   An OpenSource Recursive DNS resolver by [@insanekakarot](https://github.com/insanekakarot) & [@syedovaisuallah](https://github.com/SYEDOVAISULLAH)
+  .
