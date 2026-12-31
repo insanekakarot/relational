@@ -1,0 +1,13 @@
+# PyCache
+__pycache__/
+__pycache__/**.pyc
+
+# Test folder
+tests/
+tests/**.py
+
+# Build Dependencies
+**.egg-info/
+
+# Test python file
+test.py
